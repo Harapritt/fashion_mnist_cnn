@@ -2,9 +2,7 @@
 
 My first neural network project. I built a convolutional neural network that looks at a tiny 28x28 grayscale picture and decides which of 10 clothing types it is: T-shirt, trouser, pullover, dress, coat, sandal, shirt, sneaker, bag or ankle boot.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/fashion-mnist-cnn/blob/main/fashion_mnist_cnn.ipynb)
-
-## How it did
+## How it did ??
 
 **90.27% accuracy on the 10,000 test images.**
 
@@ -50,18 +48,7 @@ Flatten -> Dropout(0.4) -> Dense(128) -> Softmax(10)
 - Batch size: 128, up to 20 epochs with early stopping (it stopped after 6)
 - 10% of the training data held out for validation
 
-## Run it yourself
-
-Easiest: click the Colab badge at the top, then **Runtime -> Run all**. It takes about 10 minutes on the free CPU. Switching Colab to a GPU runtime makes it much faster.
-
-Or locally:
-
-```bash
-pip install tensorflow scikit-learn seaborn matplotlib
-jupyter notebook fashion_mnist_cnn.ipynb
-```
-
-## What I'd do next
+## What I'd do next!!!
 
 - Add data augmentation to reduce overfitting
 - Try transfer learning
